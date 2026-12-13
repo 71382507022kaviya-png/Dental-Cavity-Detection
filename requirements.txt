@@ -1,7 +1,7 @@
 
 streamlit
-numpy
-opencv-contrib-python
+numpy==1.26.4
+opencv-contrib-python-headless==4.11.0.86
 scikit-learn
 joblib
 Pillow
